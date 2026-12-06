@@ -88,3 +88,4 @@ npm run dev
 1. Navigate to **[http://localhost:3000](http://localhost:3000)** in your browser.
 2. Sign up or log in.
 3. Access the Smart Meter panel to view real-time metrics, consumption forecasts, anomaly alerts, and recommendations.
+# GridAI
